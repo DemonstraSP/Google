@@ -1,0 +1,6 @@
+{
+  "name": "RichRoll",
+  "description": "Offline pass-and-play and local Wi-Fi multiplayer property trading board game with world cities, dice, houses, hotels, auctions, and player trades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

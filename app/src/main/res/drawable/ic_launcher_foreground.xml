@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Gold Crown perched cleanly inside the 66dp safe zone -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M38,39 L41,28 L49,34 L54,25 L59,34 L67,28 L70,39 Z" />
+    <!-- Primary Rounded Die Body -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M34,43 L74,43 C77.3,43 80,45.7 80,49 L80,75 C80,78.3 77.3,81 74,81 L34,81 C30.7,81 28,78.3 28,75 L28,49 C28,45.7 30.7,43 34,43 Z" />
+    <!-- Subtle Die Divider / Highlight Accent -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,43 L74,43 C77.3,43 80,45.7 80,49 L80,75 C80,78.3 77.3,81 74,81 L54,81 Z" />
+    <!-- Left Die Pips (3 diagonal) -->
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M35.5,48 A3,3 0 1,1 35.49,48 Z" />
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M41.5,59 A3,3 0 1,1 41.49,59 Z" />
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M47.5,70 A3,3 0 1,1 47.49,70 Z" />
+    <!-- Right Die Pips (4 corners + center electric indigo pip) -->
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M61.5,48 A3,3 0 1,1 61.49,48 Z" />
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M72.5,48 A3,3 0 1,1 72.49,48 Z" />
+    <path
+        android:fillColor="#7C6CF6"
+        android:pathData="M67,59 A3.2,3.2 0 1,1 66.99,59 Z" />
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M61.5,70 A3,3 0 1,1 61.49,70 Z" />
+    <path
+        android:fillColor="#1E1838"
+        android:pathData="M72.5,70 A3,3 0 1,1 72.49,70 Z" />
+</vector>

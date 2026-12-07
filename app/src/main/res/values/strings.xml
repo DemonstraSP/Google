@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">RichRoll</string>
+    <string name="tagline">World City Property Trading</string>
+    <string name="mode_pass_and_play">Pass &amp; Play</string>
+    <string name="mode_pass_and_play_desc">2–6 players on one device with optional smart bots</string>
+    <string name="mode_local_wifi">Local Wi-Fi Multiplayer</string>
+    <string name="mode_local_wifi_desc">Host or join a live game on the same Wi-Fi or hotspot</string>
+    <string name="resume_saved_game">Resume Saved Match</string>
+    <string name="host_game">Host LAN Room</string>
+    <string name="join_game">Join LAN Room</string>
+    <string name="start_game">Start Game</string>
+    <string name="roll_dice">Roll Dice</string>
+    <string name="roll_again">Roll Again</string>
+    <string name="end_turn">End Turn</string>
+    <string name="buy_property">Buy %1$s</string>
+    <string name="skip_property">Pass</string>
+    <string name="auction_property">Auction</string>
+    <string name="pay_bail">Pay $50 Bail</string>
+    <string name="use_pardon">Use Pardon Card</string>
+    <string name="declare_bankrupt">Bankrupt</string>
+    <string name="tab_properties">Properties</string>
+    <string name="tab_trades">Trades</string>
+    <string name="tab_feed">Log &amp; Chat</string>
+    <string name="create_trade">Create Trade</string>
+    <string name="house_rules">House Rules</string>
+    <string name="pass_device_title">Pass the Device</string>
+    <string name="ready_to_play">I\'m Ready</string>
+    <string name="victory_title">World Tycoon!</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_to_home">Main Menu</string>
+</resources>
